@@ -1,2 +1,5 @@
-.idea/
+# macOS
 .DS_Store
+
+# JetBrains / DataGrip
+.idea/
